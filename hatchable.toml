@@ -1,0 +1,5 @@
+# Hatchable project manifest. This file marks the folder as a
+# Hatchable project and declares the services it uses.
+# Reference: https://hatchable.com/docs/developers/config
+name = "Justine & Shaun — Wedding Website"
+description = "A mobile-friendly modern luxury wedding invitation and RSVP website for Justine and Shaun, May 9, 2027, in black, white and gold."
